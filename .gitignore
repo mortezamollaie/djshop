@@ -1,0 +1,6 @@
+.venv
+venv
+build/
+lib/
+lib64/
+__pycache__/
